@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 25% 8%;
+    --foreground: 200 20% 95%;
+
+    --card: 210 20% 12%;
+    --card-foreground: 200 20% 95%;
+
+    --popover: 210 20% 12%;
+    --popover-foreground: 200 20% 95%;
+
+    --primary: 200 60% 65%;
+    --primary-foreground: 210 25% 8%;
+
+    --secondary: 210 15% 18%;
+    --secondary-foreground: 200 20% 90%;
+
+    --muted: 210 15% 15%;
+    --muted-foreground: 200 10% 55%;
+
+    --accent: 200 80% 75%;
+    --accent-foreground: 210 25% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 200 15% 20%;
+    --input: 200 15% 20%;
+    --ring: 200 60% 65%;
+
+    --radius: 0rem;
+
+    --ice: 195 80% 85%;
+    --ice-foreground: 210 25% 8%;
+    --frost: 200 30% 75%;
+    --silver: 210 10% 80%;
+    --deep: 210 30% 5%;
+    --overlay: 210 25% 8%;
+
+    --sidebar-background: 210 25% 8%;
+    --sidebar-foreground: 200 20% 95%;
+    --sidebar-primary: 200 60% 65%;
+    --sidebar-primary-foreground: 210 25% 8%;
+    --sidebar-accent: 210 15% 18%;
+    --sidebar-accent-foreground: 200 20% 90%;
+    --sidebar-border: 200 15% 20%;
+    --sidebar-ring: 200 60% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .text-gradient-ice {
+    background: linear-gradient(135deg, hsl(200 60% 65%), hsl(195 80% 85%), hsl(200 30% 75%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-overlay-dark {
+    background: linear-gradient(180deg, hsla(210, 25%, 8%, 0.6) 0%, hsla(210, 25%, 8%, 0.85) 100%);
+  }
+
+  .bg-overlay-gradient {
+    background: linear-gradient(180deg, hsla(210, 25%, 8%, 0.2) 0%, hsla(210, 25%, 8%, 0.8) 60%, hsla(210, 25%, 8%, 1) 100%);
+  }
+
+  .bg-ice-gradient {
+    background: linear-gradient(135deg, hsl(200, 40%, 22%) 0%, hsl(210, 25%, 14%) 100%);
+  }
+
+  .glass {
+    background: hsla(210, 25%, 12%, 0.4);
+    backdrop-filter: blur(20px) saturate(1.5);
+    -webkit-backdrop-filter: blur(20px) saturate(1.5);
+    border: 1px solid hsla(200, 20%, 95%, 0.08);
+  }
+
+  .glass-strong {
+    background: hsla(210, 25%, 10%, 0.6);
+    backdrop-filter: blur(40px) saturate(1.8);
+    -webkit-backdrop-filter: blur(40px) saturate(1.8);
+    border: 1px solid hsla(200, 20%, 95%, 0.1);
+  }
+
+  .glass-light {
+    background: hsla(200, 60%, 65%, 0.08);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid hsla(200, 60%, 65%, 0.12);
+  }
+
+  .graffiti-text {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    letter-spacing: -0.03em;
+    opacity: 0.15;
+  }
+}
